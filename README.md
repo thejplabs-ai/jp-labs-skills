@@ -10,6 +10,10 @@ Cada vídeo adiciona uma skill aqui. Pega, usa, adapta pra sua marca.
 - **radar**: acha o reel que fugiu da média do próprio criador, não o de mais views. Você dá a lista de perfis do Instagram que quer vigiar, ele busca os reels recentes, assiste os melhores com o `analisar-video` e entrega uma shortlist com o porquê de cada um. Precisa de uma conta grátis na [Apify](https://apify.com) (o plano grátis dá 5 dólares por mês; 10 perfis custam uns 40 centavos de dólar por busca).
 - **grill**: antes de fazer, o Claude te entrevista. Uma pergunta por vez, com a resposta que ele recomenda, até vocês dois entenderem a mesma coisa. Use com `/grill` antes de qualquer tarefa que tenha mais de um jeito de fazer. Baseada na skill do [Matt Pocock](https://github.com/mattpocock/skills) (MIT).
 
+## Pedidos prontos
+
+- **[motion](motion/pedido-motion.md)**: o vídeo do teu produto com o Claude Code, sem editor e sem After Effects. Cinco blocos pra colar no Claude Code, um por vez, trocando o que está entre colchetes. Do vídeo "Quanto um editor cobraria pra fazer o vídeo do teu produto assim?".
+
 ## Mods
 
 - **progresso** — barra de progresso dos teus planos acima do prompt e painel `/progresso`: o que foi feito, o que falta e qual é a próxima etapa. O Claude mantém sozinho. [Detalhes e o que ele acessa](progresso/README.md).
